@@ -1,301 +1,273 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SENIOR FEST 2027 — Printable Poster</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forever Young: Seniors’ Celebration — Printable Poster</title>
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=erode@500,600&f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
   <style>
     :root {
-      --black: #09090b;
-      --muted: #52525b;
-      --red: #e11d48;
-      --border: #e4e4e7;
+      --sand: oklch(93.5% 0.028 74);
+      --sheet: oklch(97.8% 0.012 78);
+      --burgundy: oklch(39% 0.142 23);
+      --ink: oklch(21% 0.035 26);
+      --muted: oklch(44% 0.028 32);
+      --rule: oklch(36% 0.12 24 / 0.25);
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
-      padding: 1.5rem;
-      background: #18181b;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      color: var(--black);
+      padding: 24px;
+      background: oklch(28% 0.02 30);
+      font-family: "General Sans", system-ui, sans-serif;
+      color: var(--ink);
       -webkit-font-smoothing: antialiased;
     }
 
     .toolbar {
       max-width: 8.5in;
-      margin: 0 auto 1rem;
+      margin: 0 auto 16px;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      background: #09090b;
-      border: 1px solid #27272a;
-      color: #fafafa;
-      padding: 0.75rem 1.25rem;
-      border-radius: 10px;
-      font-size: 0.88rem;
+      background: var(--ink);
+      color: var(--sheet);
+      padding: 12px 20px;
+      border-radius: 6px;
+      font-size: 0.9rem;
     }
 
     .print-btn {
-      background: var(--red);
-      color: #ffffff;
-      border: none;
-      padding: 0.55rem 1.15rem;
-      border-radius: 8px;
-      font-family: 'Space Grotesk', sans-serif;
-      font-weight: 700;
+      background: var(--burgundy);
+      color: var(--sheet);
+      border: 0;
+      padding: 10px 18px;
+      border-radius: 4px;
+      font: 600 0.9rem/1 inherit;
       cursor: pointer;
     }
 
-    .sheet {
+    .poster {
       width: 8.5in;
-      min-height: 10.6in;
+      height: 10.9in;
       margin: 0 auto;
-      background: #ffffff;
-      padding: 0.48in 0.52in;
+      background: var(--sand);
+      padding: 0.46in 0.54in;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
     }
 
-    .top-strip {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 3px solid var(--black);
-      padding-bottom: 0.14in;
-      font-size: 10pt;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
+    .mast {
+      text-align: center;
+      padding-bottom: 0.16in;
+      border-bottom: 2px solid var(--burgundy);
     }
 
-    .badge-red {
-      background: var(--red);
-      color: #ffffff;
-      padding: 0.06in 0.16in;
-      border-radius: 5px;
-    }
-
-    .title-area {
-      padding: 0.22in 0 0.18in;
-    }
-
-    h1 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 62pt;
-      font-weight: 700;
-      line-height: 0.9;
-      letter-spacing: -0.04em;
-      text-transform: uppercase;
-      margin: 0 0 0.1in;
-    }
-
-    h1 span {
-      color: var(--red);
-    }
-
-    .tagline {
-      font-size: 13.5pt;
-      font-weight: 600;
-      color: var(--muted);
+    .mast h1 {
+      font-family: "Erode", Georgia, serif;
+      font-weight: 500;
+      font-size: 50pt;
+      line-height: 0.94;
+      letter-spacing: -0.02em;
+      color: var(--burgundy);
       margin: 0;
     }
 
-    .event-bar {
-      background: var(--black);
-      color: #ffffff;
-      border-radius: 10px;
-      padding: 0.18in 0.24in;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 0.22in;
+    .mast p {
+      font-family: "Erode", Georgia, serif;
+      font-size: 17pt;
+      color: var(--burgundy);
+      margin: 4px 0 0;
+      letter-spacing: 0.02em;
     }
 
-    .event-bar strong {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 17pt;
+    .photo-band {
+      margin: 0.16in 0;
+      height: 2.55in;
+      overflow: hidden;
+      border: 1px solid var(--rule);
+    }
+
+    .photo-band img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
       display: block;
     }
 
-    .event-bar span {
+    .date-bar {
+      background: var(--burgundy);
+      color: var(--sheet);
+      padding: 0.14in 0.22in;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.18in;
+    }
+
+    .date-bar strong {
+      font-family: "Erode", Georgia, serif;
+      font-weight: 500;
+      font-size: 18pt;
+    }
+
+    .date-bar span {
       font-size: 10.5pt;
-      color: #d4d4d8;
+      font-weight: 500;
     }
 
-    .grid-2 {
+    .cols {
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 0.28in;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 0.26in;
     }
 
-    .sec-label {
-      font-size: 9pt;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--red);
+    .sheet-box {
+      background: var(--sheet);
+      border-top: 2px solid var(--burgundy);
+      padding: 0.14in 0.18in;
+    }
+
+    .sheet-box h2 {
+      font-family: "Erode", Georgia, serif;
+      font-weight: 500;
+      font-size: 15pt;
+      color: var(--burgundy);
       margin: 0 0 0.08in;
     }
 
-    .schedule-tbl {
+    .lineup {
       width: 100%;
       border-collapse: collapse;
-      font-size: 10.5pt;
+      font-size: 10pt;
     }
 
-    .schedule-tbl td {
-      padding: 0.065in 0;
-      border-bottom: 1px solid var(--border);
+    .lineup td {
+      padding: 0.055in 0;
+      border-bottom: 1px solid var(--rule);
     }
 
-    .schedule-tbl td:first-child {
-      font-family: 'Space Grotesk', sans-serif;
-      font-weight: 700;
-      width: 1.3in;
+    .lineup td:first-child {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 9pt;
+      color: var(--burgundy);
+      width: 0.9in;
     }
 
-    .bingo-hl td:last-child {
-      font-weight: 700;
-      color: var(--red);
-    }
-
-    .specs {
+    .highlights {
       display: grid;
-      gap: 0.12in;
+      gap: 0.1in;
+      font-size: 10pt;
     }
 
-    .spec-card {
-      border: 1.5px solid var(--border);
-      border-radius: 8px;
-      padding: 0.11in 0.14in;
+    .highlights strong {
+      display: block;
+      color: var(--ink);
+      margin-bottom: 2px;
     }
 
-    .spec-card h3 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 11.5pt;
-      margin: 0 0 0.03in;
-    }
-
-    .spec-card p {
+    .highlights p {
       margin: 0;
-      font-size: 9.8pt;
       color: var(--muted);
       line-height: 1.38;
     }
 
-    .bottom-cta {
-      border-top: 3px solid var(--black);
-      padding-top: 0.14in;
+    .foot {
+      border-top: 1.5px solid var(--burgundy);
+      padding-top: 0.12in;
       display: flex;
       justify-content: space-between;
-      align-items: center;
-      font-size: 11pt;
+      align-items: baseline;
+      font-size: 10.5pt;
     }
 
-    .url {
-      font-family: 'Space Grotesk', sans-serif;
-      font-weight: 700;
-      font-size: 13pt;
+    .foot-url {
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 500;
+      color: var(--burgundy);
     }
 
-    @page {
-      size: letter portrait;
-      margin: 0.2in;
-    }
+    @page { size: letter portrait; margin: 0; }
 
     @media print {
-      body {
-        background: #ffffff;
-        padding: 0;
-      }
-      .toolbar {
-        display: none !important;
-      }
-      .sheet {
-        width: 100%;
-        min-height: auto;
-      }
+      body { background: var(--sand); padding: 0; }
+      .toolbar { display: none !important; }
+      .poster { width: 100%; height: 11in; }
     }
   </style>
 </head>
 <body>
   <div class="toolbar">
-    <span><strong>Printable 8.5×11" Event Poster</strong> — Click any text to edit before printing.</span>
-    <button type="button" class="print-btn" onclick="window.print()">Print Poster (Ctrl+P)</button>
+    <span><strong>Forever Young 8.5×11" Poster</strong> — Click any text to edit before printing.</span>
+    <button type="button" class="print-btn" onclick="window.print()">Print / Save PDF (Ctrl+P)</button>
   </div>
 
-  <div class="sheet" contenteditable="true" spellcheck="false">
+  <div class="poster" contenteditable="true" spellcheck="false">
     <div>
-      <div class="top-strip">
-        <span>Steele Wheels Motor Museum · Halifax</span>
-        <span class="badge-red">100% Free Admission &amp; Free Bingo</span>
+      <header class="mast">
+        <h1>FOREVER YOUNG</h1>
+        <p>SENIORS’ CELEBRATION</p>
+      </header>
+
+      <div class="photo-band">
+        <img src="images/steele-wheels-showroom.jpg" alt="Steele Wheels Motor Museum Showroom">
       </div>
 
-      <div class="title-area">
-        <h1>SENIOR <span>FEST.</span></h1>
-        <p class="tagline">8 Hours Live · 4 Bands &amp; Stage Shows · 4 Free Prize Bingos · 75+ Classic Cars</p>
+      <div class="date-bar">
+        <strong>May 8, 2027 · 11:00 am to 7:00 pm</strong>
+        <span>Steele Wheels Motor Museum · Free Admission</span>
       </div>
 
-      <div class="event-bar">
-        <div>
-          <strong>SATURDAY, MAY 8, 2027 · 11 AM – 7 PM</strong>
-          <span>66 Otter Lake Court, Bayers Lake, Halifax (Early doors 10:30 AM)</span>
-        </div>
-        <div style="text-align: right;">
-          <strong style="color: #fb7185;">FREE ENTRY</strong>
-          <span>Free On-Site Parking</span>
-        </div>
-      </div>
-
-      <div class="grid-2">
-        <div>
-          <p class="sec-label">Hourly Set Times</p>
-          <table class="schedule-tbl">
-            <tr><td>11:00 – 12:00</td><td>Swing Dancing</td></tr>
-            <tr class="bingo-hl"><td>12:00 – 1:00</td><td>FREE PRIZE BINGO — Round 1</td></tr>
-            <tr><td>1:00 – 2:00</td><td>Live Band (50s–70s Classics)</td></tr>
-            <tr class="bingo-hl"><td>2:00 – 3:00</td><td>FREE PRIZE BINGO — Round 2</td></tr>
-            <tr><td>3:00 – 4:00</td><td>Show on Stage</td></tr>
-            <tr class="bingo-hl"><td>4:00 – 5:00</td><td>FREE PRIZE BINGO — Round 3</td></tr>
-            <tr><td>5:00 – 6:00</td><td>Live Singing Showcase</td></tr>
-            <tr class="bingo-hl"><td>6:00 – 7:00</td><td>FREE PRIZE BINGO — Grand Finale</td></tr>
+      <div class="cols">
+        <div class="sheet-box">
+          <h2>Hourly Main Stage Lineup</h2>
+          <table class="lineup">
+            <tr><td>11:00 am</td><td>Swing Dancing</td></tr>
+            <tr><td>12:00 pm</td><td><strong>Free Prize Bingo — Round 1</strong></td></tr>
+            <tr><td>1:00 pm</td><td>Live Band (50s to 70s Classics)</td></tr>
+            <tr><td>2:00 pm</td><td><strong>Free Prize Bingo — Round 2</strong></td></tr>
+            <tr><td>3:00 pm</td><td>Show on Stage</td></tr>
+            <tr><td>4:00 pm</td><td><strong>Free Prize Bingo — Round 3</strong></td></tr>
+            <tr><td>5:00 pm</td><td>Live Singing Showcase</td></tr>
+            <tr><td>6:00 pm</td><td><strong>Free Prize Bingo — Finale</strong></td></tr>
           </table>
         </div>
 
-        <div class="specs">
-          <p class="sec-label" style="margin-bottom: 0;">On Site All Day</p>
-          <div class="spec-card">
-            <h3>4 Free Prize Bingo Hours</h3>
-            <p>Easy-read slider cards, huge numbers on the stage LED wall &amp; prizes every game.</p>
-          </div>
-          <div class="spec-card">
-            <h3>75+ Classic Cars &amp; Airstream Café</h3>
-            <p>Explore the 40,000 sq. ft. showroom plus coffee, lunch &amp; supper from the indoor Airstream.</p>
-          </div>
-          <div class="spec-card">
-            <h3>Wellness &amp; Community Expo</h3>
-            <p>30+ local senior &amp; health booths upstairs via elevator.</p>
-          </div>
-          <div class="spec-card">
-            <h3>100% Wheelchair Accessible</h3>
-            <p>Step-free floor, elevator, loaner wheelchairs &amp; flat front-door bus drop-off.</p>
+        <div class="sheet-box">
+          <h2>Inside the Celebration</h2>
+          <div class="highlights">
+            <div>
+              <strong>Four Hours of Free Prize Bingo</strong>
+              <p>Jumbo slider cards, giant stage LED numbers, and prizes every hour.</p>
+            </div>
+            <div>
+              <strong>75+ Classic Cars &amp; Airstream Diner</strong>
+              <p>Walk 40,000 sq. ft. of vintage cruisers plus coffee, lunch, and supper.</p>
+            </div>
+            <div>
+              <strong>Health, Wellness &amp; Community Booths</strong>
+              <p>Local resources and exhibitors upstairs via passenger elevator.</p>
+            </div>
+            <div>
+              <strong>Free Parking &amp; Step-Free Access</strong>
+              <p>66 Otter Lake Ct, Bayers Lake · Wheelchair accessible &amp; bus drop-off.</p>
+            </div>
           </div>
         </div>
       </div>
     </div>
 
-    <div class="bottom-cta">
-      <span><strong>Walk-ins welcome all day.</strong> Optional free RSVP:</span>
-      <span class="url">wajdimasad.github.io/Seniorfestns</span>
-    </div>
+    <footer class="foot">
+      <span><strong>100% Free Admission.</strong> Walk-ins welcome all day · Optional RSVP:</span>
+      <span class="foot-url">wajdimasad.github.io/Seniorfestns</span>
+    </footer>
   </div>
 </body>
 </html>
